@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>NSO</title>
+    <script src="/js/all.min.js" async></script>
+    <style>
+        body {
+            margin: 0;
+            background: #120b12;
+            overflow: hidden;
+        }
+
+        #canvas {
+            width: 100%;
+            height: 100vh;
+            display: block;
+        }
+
+        #loader {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        #loader.hide {
+            display: none;
+        }
+
+        #unity-progress-bar-empty {
+            width: 300px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px auto;
+        }
+
+        #unity-progress-bar-full {
+            height: 100%;
+            width: 0%;
+            background: #fff;
+            transition: width 0.3s ease;
+        }
+
+        #percentProgress {
+            font-size: 24px;
+            margin: 10px 0 0 0;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canvas"></canvas>
+    <div id="loader">
+        <h1>THIS IS AN OLD VERSION!!</h1>
+        <h1>please update your links or</h1>
+        <h1>go to settings and click</h1>
+        <h1>clear cache if you're on selenite</h1>
+        <p>this is still here as a reminder</p>
+        
+</body>
+
+</html>
